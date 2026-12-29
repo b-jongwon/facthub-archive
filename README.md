@@ -22,3 +22,14 @@
 - facthub: excluded / non-source or unsupported asset — 1개
 - facthub: included / snapshot — 214개
 - facthub: relocated / archived CI definition; not executed in new repository — 1개
+
+
+## 2026-12-29 · 개발 기록 보완
+[검증 결과와 보관 범위](DESKTOP.md) · [출처](DESKTOP_SOURCES.json)
+
+
+## 수업용 MVC 버전과 개인 서비스의 차이
+
+[초기 Spring MVC 코드](desktop/mvc/README.md)는 분석 도구를 아직 연결하지 않은 단계에서 사용자 요청과 분석 결과 저장을 따로 검증한 사본이다. 가입과 로그인, 게시글과 댓글, 모의 분석, 저장, 신고 처리까지 [12개 테스트](desktop/mvc/TEST_RESULTS.md)를 실행해 모두 통과했다. 이 폴더에서 mvn test로 확인할 수 있다.
+
+수업 이후 개인 프로젝트로 확장하면서 영속 저장과 외부 분석으로 범위를 넓혔다. 분석 제공자가 오류를 반환했을 때 실패 상태를 남기는 문제와 인증 과정이 중요해졌다. 두 버전의 시험 결과는 독립적으로 관리한다.

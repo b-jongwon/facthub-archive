@@ -4,5 +4,11 @@
     "original": "https://github.com/b-jongwon/Post-proto",
     "commit": "1e0aa91f88ee7f872a9371fc875957540d8e41ef",
     "commit_date": "2026-07-31"
+  },
+  {
+    "source": "desktop review",
+    "activity": "ACT-007",
+    "date": "2026-12-29",
+    "see": "DESKTOP_SOURCES.json"
   }
 ]

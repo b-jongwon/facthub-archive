@@ -1,0 +1,59 @@
+{
+  "id": "ACT-007",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "original": "https://github.com/b-jongwon/Post-proto",
+      "folder": "facthub",
+      "commit": "1e0aa91f88ee7f872a9371fc875957540d8e41ef",
+      "commit_date": "2026-07-31"
+    },
+    {
+      "source": "desktop review",
+      "activity": "ACT-007",
+      "date": "2026-12-29",
+      "see": "DESKTOP_SOURCES.json"
+    }
+  ],
+  "files": {
+    "desktop/mvc/.gitignore": "7f8fc94b335b384901996a6cdbe751b593a9bf7f90a69a0628e255bd25cc3651",
+    "desktop/mvc/pom.xml": "53113ec4e6c73d12ecd1d291e7683986143890507530ffa9f7e48225ad3134f9",
+    "desktop/mvc/README.md": "bb3440bb907553e5cd006457b40e57849e0d38021ab1720f57a531a3590fc7d7",
+    "desktop/mvc/src/main/java/com/example/facthub/common/ApiResponse.java": "392d1cd26ca9e1dd90beba39eeb6c0d34e11f3cc9b1b6664ebdf18e2f02c408a",
+    "desktop/mvc/src/main/java/com/example/facthub/common/GlobalExceptionHandler.java": "e3909cf364dd64b0d9bfdef9f17a596b74d4695d237cf7ac463ba3dfcfe60c9a",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/AdminController.java": "a1f76b9b1a7d2d3582486a92c70374da3e7feee909d73d85d620c49d6117deb5",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/AnalysisController.java": "726686f476cb74a6ec76c95430db7df9a13084f108cb99b6780ad0ca4eaa8842",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/BookmarkController.java": "a1f4f78045f924def78722a65e0376928a039f89d5ca0175c6a24d82a0e90db4",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/CommentController.java": "f43e1f0aa61d7d2361db7f4bd4a68daa4643de16d584462fa3679999bd1afa65",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/PostController.java": "ae471d0c67e36a2db540bf40e47667bb023988e46273260850bc065313d2b59a",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/ReportController.java": "6fb95b74451a68649c5449b0321c0abf7afcf1a324bce08ce0347377c9c0796a",
+    "desktop/mvc/src/main/java/com/example/facthub/controller/UserController.java": "6b7df363862043c121d732ad75e4eadde6ccc8e989473d6d38b06feed86a144f",
+    "desktop/mvc/src/main/java/com/example/facthub/dto/Requests.java": "16c19a377c95bfbc7ee7b18fceab934faa50861ca7b18e4fc2b3844a59c80301",
+    "desktop/mvc/src/main/java/com/example/facthub/FacthubApplication.java": "d6ee5dba92e3bb7336d44c0df2cdfdb8fdcac850f4faac25b4a2a200b1912d7b",
+    "desktop/mvc/src/main/java/com/example/facthub/model/AnalysisRequest.java": "8a5d3f332b3b31526631ec5ed7afd1406ceca17525699bc0dd14674b720b95b4",
+    "desktop/mvc/src/main/java/com/example/facthub/model/AnalysisResult.java": "8fa2d1edb0729e8eae98396cbb562b8b9b190fc0f76a483540025b5be4a0a622",
+    "desktop/mvc/src/main/java/com/example/facthub/model/Bookmark.java": "1c40c6ccdfdb39935392145273f4be9c4b398ac0c8b489dbadc081187ca644dd",
+    "desktop/mvc/src/main/java/com/example/facthub/model/Comment.java": "07f507b63ce2a11afff7a6080aefae04de81ce81268379145cb89e384da28c8d",
+    "desktop/mvc/src/main/java/com/example/facthub/model/ContentSource.java": "151628feeee97490bd630c46cf242fe7fdb3222a92bc243a2e99d6f5409deaa9",
+    "desktop/mvc/src/main/java/com/example/facthub/model/Post.java": "61816139531f449cbee5b81d6ae4cdf4d803f48545ddc1bfa391a05c27e2cec5",
+    "desktop/mvc/src/main/java/com/example/facthub/model/Report.java": "1db50891cfe50d646807a85cee0e05a960573bd8eb1f59a975bc2858ec004ec4",
+    "desktop/mvc/src/main/java/com/example/facthub/model/Types.java": "b2993ee0dc71e3c8b829bca7bd608cd35ca2ad4040a48c52dc568da8a175674d",
+    "desktop/mvc/src/main/java/com/example/facthub/model/User.java": "54d049ea14d4b72e4908f05caa5892e16f23b0635b1b67f791c13d91aef542ce",
+    "desktop/mvc/src/main/java/com/example/facthub/service/AdminService.java": "36e5413d5e5cc8cb72f08dd1b1f8cbb5b189be5e53c17277174f0f2acd8ac649",
+    "desktop/mvc/src/main/java/com/example/facthub/service/AnalysisService.java": "f66a22edba614e95444f90c4693b4611738eedd3caf7c5ec57dc13a4ef58116a",
+    "desktop/mvc/src/main/java/com/example/facthub/service/CommentService.java": "728bd6b4142adad001241cbc44d8af7057caaebfab69f2849aa89f63990b5cae",
+    "desktop/mvc/src/main/java/com/example/facthub/service/PostService.java": "604fe2478f27e5890dcaab1c9b4406eec8a84dda5271a9aa4f225cc083dacc21",
+    "desktop/mvc/src/main/java/com/example/facthub/service/ReportService.java": "53150495795839333f853c588f018277fe1360e4d238f204a3256c38e55801a4",
+    "desktop/mvc/src/main/java/com/example/facthub/service/UserService.java": "16a1e68c656d40add07121057952db499726a597c1652c6eb33d0e15045de039",
+    "desktop/mvc/src/main/java/com/example/facthub/store/InMemoryStore.java": "ec78efcab802f07577bdc15cb3fe088931e3a1e01aeebb13f3d9a48303ff1c96",
+    "desktop/mvc/src/main/java/com/example/facthub/support/AuthSupport.java": "dd32e8c8d5cd06037a054ef617edaa460087a73493f40822d6e58a6f3e89a3a7",
+    "desktop/mvc/src/main/resources/application.properties": "b74b62e7593c46fcede73ffffa8f48f057768caa9f1768f840324be915f911e9",
+    "desktop/mvc/src/test/java/com/example/facthub/FacthubApplicationTests.java": "13e98befffcaf446ebb748b59566ad4c2bb364f1da0d923a151ede6db17a5119",
+    "desktop/mvc/TEST_RESULTS.md": "be68ce39f92497c8d04134d69342c5fcbfb49d869f6a4422c5dbe65c3d857c43",
+    "DESKTOP.md": "bb1af4ad4dcbd19cf4ebab8f2780a6694a838df3867e7ce7014e3b6202645f82",
+    "PROJECT_HISTORY.md": "2046b259c37bc8b165cc5ca9a4ac2e145428ea811f063c0e28481be8c8b679fa",
+    "README.md": "0f6d0637321edb363524c1bfbe8382563aefb22735f089a9ad3fa16b1ae76ff7",
+    "SOURCES.json": "521ac6ed1a0977654f23f3e5b1de8b357bf22df8e43be39b1a7e6ebeb4fa5b18"
+  },
+  "base_archive": "c0649cc08051f17ca4ba79f581f4922299c88dc3"
+}
